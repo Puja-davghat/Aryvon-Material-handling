@@ -522,11 +522,69 @@ export function getProductById(idOrSlug) {
   if (!isNaN(asNum) && asNum > 0) {
     return products.find(p => p.id === asNum) || null;
   }
-  return products.find(p => p.slug === String(idOrSlug)) || null;
+  return getProductBySlug(idOrSlug);
 }
 
-// Helper: get a single product by slug
+// Helper: get a single product by slug (checks products and category subcategories)
 export function getProductBySlug(slug) {
   if (!slug) return null;
-  return products.find(p => p.slug === String(slug)) || null;
+  const cleanSlug = String(slug).toLowerCase().trim();
+
+  // 1. Direct match in flat products list
+  const directMatch = products.find(p => p.slug === cleanSlug);
+  if (directMatch) return directMatch;
+
+  // 2. Check if slug matches subcategory in any category
+  for (const cat of categories) {
+    if (cat.subcategories) {
+      const sub = cat.subcategories.find(s => s.slug === cleanSlug);
+      if (sub) {
+        return {
+          id: sub.id,
+          name: sub.name,
+          slug: sub.slug,
+          category_id: cat.id,
+          category_slug: cat.slug,
+          category_name: cat.name,
+          tagline: cat.tagline,
+          description: sub.description || cat.description,
+          image_url: sub.image || cat.image,
+          fallback_image: cat.fallback || cat.image,
+          price_range: cat.priceRange,
+          is_active: true,
+          specifications: {
+            'Category': cat.fullName,
+            ...(sub.capacity ? { 'Capacity': sub.capacity } : {}),
+            ...(sub.height ? { 'Travel / Height': sub.height } : {}),
+            ...(sub.span ? { 'Span': sub.span } : {}),
+            ...(sub.speed ? { 'Speed': sub.speed } : {}),
+            ...(sub.type ? { 'Drive Type': sub.type } : {}),
+            ...cat.specifications
+          }
+        };
+      }
+    }
+  }
+
+  // 3. Fallback: Check if slug matches a category directly
+  const catMatch = categories.find(c => c.slug === cleanSlug || c.productSlug === cleanSlug);
+  if (catMatch) {
+    return {
+      id: catMatch.id,
+      name: catMatch.fullName,
+      slug: catMatch.slug,
+      category_id: catMatch.id,
+      category_slug: catMatch.slug,
+      category_name: catMatch.name,
+      tagline: catMatch.tagline,
+      description: catMatch.description,
+      image_url: catMatch.image,
+      fallback_image: catMatch.fallback || catMatch.image,
+      price_range: catMatch.priceRange,
+      is_active: true,
+      specifications: catMatch.specifications || {}
+    };
+  }
+
+  return null;
 }
