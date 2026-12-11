@@ -7,7 +7,7 @@ import WhatsAppIcon from '../components/WhatsAppIcon';
 
 export default function Contact() {
   // Clean mailto without massive body to ensure the OS launches the default mail client directly without forcing Microsoft Edge
-  const mailtoUrl = 'mailto:aryvonmhe@gmail.com?subject=Material%20Handling%20Equipment%20Enquiry%20-%20ARYVON';
+  const mailtoUrl = 'mailto:Sales@aryvon.in?subject=Material%20Handling%20Equipment%20Enquiry%20-%20ARYVON';
   const whatsappUrl = 'https://wa.me/918329358214?text=Hello%20ARYVON%20Team%2C%20I%20would%20like%20to%20enquire%20about%20your%20material%20handling%20equipment.';
   return (
     <div className="space-y-12 sm:space-y-16 py-10 sm:py-16">
@@ -120,7 +120,7 @@ export default function Contact() {
                     className="text-lg font-bold text-brand-navy hover:text-brand-orange transition-colors tracking-wide block mt-0.5"
                     title="Click to open your default email app"
                   >
-                    aryvonmhe@gmail.com
+                    Sales@aryvon.in
                   </a>
                   <p className="text-xs text-slate-500">
                     Click to open your default email application directly, or send site drawings &amp; RFPs.

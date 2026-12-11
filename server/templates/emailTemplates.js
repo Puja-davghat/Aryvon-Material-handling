@@ -130,7 +130,7 @@ function generateClientEmail({ fullName, companyName, phone, email, productName,
                     </p>
                     <p style="margin: 0; font-size: 13px; color: #7c2d12; line-height: 1.5;">
                       Call us directly: <a href="tel:8080238541" style="color: #ea580c; font-weight: 700; text-decoration: none;">80802 38541</a><br>
-                      Email: <a href="mailto:aryvonmhe@gmail.com" style="color: #ea580c; font-weight: 700; text-decoration: none;">aryvonmhe@gmail.com</a>
+                      Email: <a href="mailto:Sales@aryvon.in" style="color: #ea580c; font-weight: 700; text-decoration: none;">Sales@aryvon.in</a>
                     </p>
                   </td>
                 </tr>

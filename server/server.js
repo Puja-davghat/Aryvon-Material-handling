@@ -120,7 +120,7 @@ async function handleEnquiry(req, res) {
 
     const supportPhone = process.env.SUPPORT_PHONE || '80802 38541';
     const supportPhoneTel = 'tel:8080238541';
-    const ownerEmail = process.env.OWNER_EMAIL || 'aryvonmhe@gmail.com';
+    const ownerEmail = process.env.OWNER_EMAIL || 'Sales@aryvon.in';
 
     // 5. On-screen Success Message
     const formattedSuccessMessage = `Enquiry Successfully Received! Reference ID: ${referenceId}. Thank you for your enquiry. Your specifications have been recorded and forwarded to our application engineering team. An engineer will contact you promptly at ${phone}. Urgent equipment requirement? Call us directly: ${supportPhone} (${supportPhoneTel}) or email ${ownerEmail}.`;

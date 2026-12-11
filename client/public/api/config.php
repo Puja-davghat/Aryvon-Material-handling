@@ -15,7 +15,7 @@ return [
         'host'       => getenv('SMTP_HOST') ?: 'smtp.gmail.com',
         'port'       => (int)(getenv('SMTP_PORT') ?: 587),
         'auth'       => true,
-        'username'   => getenv('SMTP_USER') ?: 'aryvonmhe@gmail.com',
+        'username'   => getenv('SMTP_USER') ?: 'Sales@aryvon.in',
         // Paste your 16-character Gmail App Password or cPanel email password below:
         'password'   => getenv('SMTP_PASS') ?: 'your-app-password-here',
         'secure'     => getenv('SMTP_SECURE') ?: 'tls',
@@ -25,18 +25,18 @@ return [
 
     // ── Email Routing & Identities ──
     'mail' => [
-        'from_email' => 'aryvonmhe@gmail.com',
+        'from_email' => 'Sales@aryvon.in',
         'from_name'  => 'ARYVON Material Handling Solutions',
         
         // Owner receives full customer enquiry copy
-        'admin_email'=> 'aryvonmhe@gmail.com',
+        'admin_email'=> 'Sales@aryvon.in',
         'admin_name' => 'ARYVON Application Engineering Team',
         
         // Company contact details
         'support_phone'     => '+91 80802 38541',
         'support_phone_tel' => 'tel:+918080238541',
         'whatsapp_phone'    => '+91 83293 58214',
-        'support_email'     => 'aryvonmhe@gmail.com',
+        'support_email'     => 'Sales@aryvon.in',
     ],
 
     // ── Security & CORS Settings ──

@@ -6,7 +6,7 @@
  * - Stores NOTHING on server (zero database, zero disk storage)
  * - Uses PHPMailer with SMTP (settings loaded from config.php)
  * - Validates client email and sends confirmation email to client
- * - Emails complete inquiry specifications copy to admin (aryvonmhe@gmail.com)
+ * - Emails complete inquiry specifications copy to admin (Sales@aryvon.in)
  * - Returns JSON response with on-screen success message
  */
 
@@ -105,7 +105,7 @@ $referenceId  = '#ARY-' . $randomDigits;
 
 $supportPhone = $config['mail']['support_phone'] ?? '80802 38541';
 $supportTel   = $config['mail']['support_phone_tel'] ?? 'tel:8080238541';
-$adminEmail   = $config['mail']['admin_email'] ?? 'aryvonmhe@gmail.com';
+$adminEmail   = $config['mail']['admin_email'] ?? 'Sales@aryvon.in';
 
 // 2. Prepare on-screen success message
 $formattedSuccessMessage = sprintf(
@@ -213,7 +213,7 @@ try {
     $mailErrors['client'] = $e->getMessage();
 }
 
-// B. Send Full Copy to Admin (aryvonmhe@gmail.com)
+// B. Send Full Copy to Admin (Sales@aryvon.in)
 try {
     $adminMail = createMailer($config);
     $adminMail->addAddress($adminEmail, 'ARYVON Admin');

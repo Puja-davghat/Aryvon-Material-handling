@@ -13,7 +13,7 @@ Production-ready static React website for **ARYVON**, engineered for showcasing 
   - Lucide React for consistent industrial iconography
 - **Email Delivery (Zero Backend Server, Zero Database)**:
   - Dispatched directly from the browser upon form submission
-  - **Email 1 (Owner Notification)**: Sends complete enquiry details to `aryvonmhe@gmail.com`
+  - **Email 1 (Owner Notification)**: Sends complete enquiry details to `Sales@aryvon.in`
   - **Email 2 (Client Confirmation)**: Sends immediate thank-you email with unique Reference ID (`#ARY-XXXXXX`) to the client's submitted email
   - Compatible with EmailJS / Web3Forms for 100% static hosting on cPanel `public_html`, Apache, Vercel, or Netlify
 - **Node.js / PHP Optional Backends**:
@@ -66,8 +66,8 @@ AryvonUC/
 2. **Automated Reference ID**:
    - The frontend generates a unique tracking code: `#ARY-` + 6 random digits (e.g., `#ARY-849201`).
 3. **Automated Dual Email Dispatch**:
-   - **Email to Owner (`aryvonmhe@gmail.com`)**: Receives all client details, phone, email, equipment requirement, and tracking ID.
-   - **Email to Client**: Receives a thank-you confirmation with their Reference ID, submitted details, and contact lines (`80802 38541` / `aryvonmhe@gmail.com`).
+   - **Email to Owner (`Sales@aryvon.in`)**: Receives all client details, phone, email, equipment requirement, and tracking ID.
+   - **Email to Client**: Receives a thank-you confirmation with their Reference ID, submitted details, and contact lines (`80802 38541` / `Sales@aryvon.in`).
 4. **On-Screen Confirmation**:
    - Displays immediate success alert with the generated Reference ID on the exact same page.
    - Never redirects the user, never opens `mailto:`, and never launches external email apps.

@@ -289,9 +289,9 @@ export default function Footer() {
                   >
                     Official Email
                   </WordFadeDown>
-                  <a href="mailto:aryvonmhe@gmail.com?subject=Material%20Handling%20Equipment%20Enquiry%20-%20ARYVON" className="text-sm font-semibold text-white hover:text-brand-orange transition-colors block">
+                  <a href="mailto:Sales@aryvon.in?subject=Material%20Handling%20Equipment%20Enquiry%20-%20ARYVON" className="text-sm font-semibold text-white hover:text-brand-orange transition-colors block">
                     <WordFadeDown inView={inView} baseDelay={0.42} stagger={0.04}>
-                      aryvonmhe@gmail.com
+                      Sales@aryvon.in
                     </WordFadeDown>
                   </a>
                 </div>

@@ -30,7 +30,7 @@ export async function fetchProductById(idOrSlug) {
  * cPanel & Static Hosting Dual-Email Architecture:
  * 1. Checks if running on cPanel hosting with PHP backend (/api/enquiry.php):
  *    - Uses native PHPMailer to send:
- *      A) Admin notification to aryvonmhe@gmail.com with all customer details + Reference ID
+ *      A) Admin notification to Sales@aryvon.in with all customer details + Reference ID
  *      B) Customer thank-you confirmation with Reference ID directly to the customer's inbox!
  * 2. If running locally or on static hosting without PHP:
  *    - Dispatches to owner via Web3Forms (access key: 4449093e-7427-43bb-aa1a-a19f6dd33522)
@@ -101,7 +101,7 @@ export async function submitEnquiry(enquiryData) {
   // STRATEGY 2: Web3Forms Owner Dispatch (for static hosting/local dev)
   // ─────────────────────────────────────────────────────────────
   const ownerAccessKey = emailConfig.web3forms?.accessKey || '4449093e-7427-43bb-aa1a-a19f6dd33522';
-  const ownerEmail = emailConfig.company?.ownerEmail || 'aryvonmhe@gmail.com';
+  const ownerEmail = emailConfig.company?.ownerEmail || 'Sales@aryvon.in';
 
   try {
     const ownerResponse = await fetch('https://api.web3forms.com/submit', {
@@ -131,7 +131,7 @@ export async function submitEnquiry(enquiryData) {
 
     const ownerData = await ownerResponse.json();
     if (ownerResponse.ok && ownerData.success) {
-      console.log('✅ [Web3Forms] Owner notification delivered to aryvonmhe@gmail.com with Reference ID:', referenceId);
+      console.log('✅ [Web3Forms] Owner notification delivered to Sales@aryvon.in with Reference ID:', referenceId);
     }
   } catch (ownerErr) {
     console.warn('[Web3Forms Error]', ownerErr.message);

@@ -2,7 +2,7 @@
  * ARYVON - Pure Client-Side Email Configuration (ZERO Backend, ZERO Database)
  * 
  * Target Architecture:
- * 1. Owner Email (Primary Recipient): aryvonmhe@gmail.com
+ * 1. Owner Email (Primary Recipient): Sales@aryvon.in
  *    -> Key: 4449093e-7427-43bb-aa1a-a19f6dd33522 (Web3Forms Verified)
  *    -> Delivers complete customer enquiry details + unique Reference ID (#ARY-XXXXXX)
  * 
@@ -19,7 +19,7 @@ export const emailConfig = {
   // Web3Forms for Owner Notification
   web3forms: {
     accessKey: '4449093e-7427-43bb-aa1a-a19f6dd33522',
-    ownerEmail: 'aryvonmhe@gmail.com',
+    ownerEmail: 'Sales@aryvon.in',
   },
 
   // EmailJS for Customer Thank-You Confirmation
@@ -31,7 +31,7 @@ export const emailConfig = {
 
   // Company Contact Details
   company: {
-    ownerEmail: 'aryvonmhe@gmail.com',
+    ownerEmail: 'Sales@aryvon.in',
     callingPhone: '+91 8080238541',
     callingPhoneDisplay: '+91 80802 38541',
     callingPhoneTel: 'tel:+918080238541',

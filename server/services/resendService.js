@@ -108,7 +108,7 @@ async function sendEnquiryEmails({
   referenceId
 }) {
   const fromEmail = process.env.FROM_EMAIL || 'ARYVON Material Handling <onboarding@resend.dev>';
-  const ownerEmail = process.env.OWNER_EMAIL || 'aryvonmhe@gmail.com';
+  const ownerEmail = process.env.OWNER_EMAIL || 'Sales@aryvon.in';
   const timestamp = new Date().toLocaleString('en-IN', {
     timeZone: 'Asia/Kolkata',
     dateStyle: 'full',
@@ -134,7 +134,7 @@ async function sendEnquiryEmails({
       referenceId
     });
 
-    const clientText = `Dear ${fullName},\n\nThank you for your enquiry with ARYVON Material Handling Solutions.\nReference ID: ${referenceId}\n\nYour specifications for ${productName} have been recorded and forwarded to our application engineering team. An engineer will contact you promptly at ${phone}.\n\nUrgent requirement? Call 80802 38541 or email aryvonmhe@gmail.com.\n\nARYVON Material Handling Solutions`;
+    const clientText = `Dear ${fullName},\n\nThank you for your enquiry with ARYVON Material Handling Solutions.\nReference ID: ${referenceId}\n\nYour specifications for ${productName} have been recorded and forwarded to our application engineering team. An engineer will contact you promptly at ${phone}.\n\nUrgent requirement? Call 80802 38541 or email Sales@aryvon.in.\n\nARYVON Material Handling Solutions`;
 
     await sendEmail({
       from: fromEmail,
